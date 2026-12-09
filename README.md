@@ -1,5 +1,5 @@
 # CI/CD Tools and Practices Final Project Template
-
+![Build Status](https://github.com/peterken-365/ci-cd-final-project/actions/workflows/ci-build.yaml/badge.svg)
 ## Project Name: ci-cd-final-project
 
 This repository contains the template to be used for the Final Project for the Coursera course **CI/CD Tools and Practices**.
